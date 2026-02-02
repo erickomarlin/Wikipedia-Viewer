@@ -1,0 +1,89 @@
+#root {
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+#container {
+  margin: 0 auto;
+  padding: 1rem;
+  background-color: #7aa2c8;
+  width: 400px;
+  height: 700px;
+  border-radius: 15px;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 60px;
+}
+
+a {
+  text-decoration: none;
+  width: 75px;
+  color: black;
+}
+
+a:active {
+  font-size: 15.5px;
+  color: black;
+}
+
+form {
+  width: 400px;
+  margin: 0 auto;
+  margin-top: 10px;
+  border-radius: 15px;
+}
+
+input {
+  padding-left: 5px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+}
+
+button {
+  border-radius: 5px;
+  border: none;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.results-list {
+  margin: 10px;
+  margin-top: 30px;
+  height: 400px;
+  overflow-y: scroll;
+  border-radius: 10px;
+}
+
+.result-item:hover {
+  transform: scale(0.98);
+}
+
+.result-item {
+  width: 92%;
+  display: block;
+  text-decoration: none;
+  background: #f9f9f9;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  transition: all 0.1s ease-in-out;
+}
+
+.title {
+  margin: 0px auto;
+  padding: 0 10px;
+  font-size: 16px;
+}
+
+.description {
+  margin: 0 auto;
+  padding: 0 10px;
+  font-size: 12px;
+}
